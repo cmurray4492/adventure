@@ -1,10 +1,9 @@
-# Will need to descibe this program.
-
-greet = "Hello, World!"
+import game
 
 
 def main():
-    print(greet)
+    # print a welcome screen
+    game.welcome()
 
 
 if __name__ == "__main__":
